@@ -2,11 +2,17 @@
 // Use dot notation for some of the changes and bracket notation for others.
 
 var me = {
-    'name': 'Jake Overall',
-    'age': 29,
-    'hair color': 'brown'
-};
+  name: 'Jake Overall',
+  age: 29,
+  'hair color': 'brown'
+}
 
-
+me.name = 'Volodymyr'
+me.age = 30
+me['hair color'] = 'dark'
+me['city'] = 'Vinnytsia'
 // 2. Iterate over the object and print the property (key) names.
 //    Expected: name, age, hair color, city (order may vary)
+for (const key in me) {
+  console.log(key)
+}
